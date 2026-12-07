@@ -1,0 +1,12 @@
+[
+    {
+        "name": "food",
+        "completed": false,
+        "created": "07-12-2026"
+    },
+    {
+        "name": "entertainment",
+        "completed": false,
+        "created": "07-12-2026"
+    }
+]
